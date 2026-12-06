@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "id": "waybook-trip",
+    "title": "Your Journey",
+    "wordmark": "Waybook",
+    "locale": "en",
+    "dateRange": {"start": "2030-01-01", "end": "2030-01-01"},
+    "timezone": "Etc/UTC",
+    "description": "将每日安排、路线与旅行资料整理为可分享的静态路书网页。",
+    "coverAlt": "A simple illustrated route cover",
+    "theme": {"background": "#f7f5ef", "surface": "#fffefa", "text": "#252521", "accent": "#42554a"}
+  },
+  "destinations": [],
+  "days": [],
+  "stays": [],
+  "transports": []
+}

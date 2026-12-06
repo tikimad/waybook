@@ -1,0 +1,4 @@
+interface:
+  display_name: "Waybook"
+  short_description: "Build a polished, shareable travel waybook"
+  default_prompt: "Use $waybook to turn these trip materials into a clear, shareable travel waybook."

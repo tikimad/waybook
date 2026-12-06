@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="__LOCALE__">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="__COLOR_BACKGROUND__">
+  <meta name="description" content="__DESCRIPTION__">
+  <title>__TITLE__</title>
+  <link rel="canonical" href="__PUBLIC_URL__">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="__PUBLIC_URL__">
+  <meta property="og:title" content="__TITLE__">
+  <meta property="og:description" content="__DESCRIPTION__">
+  <meta property="og:image" content="__OG_IMAGE_URL__">
+  <meta property="og:image:secure_url" content="__OG_IMAGE_URL__">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1080">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:image:alt" content="__COVER_ALT__">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="__TITLE__">
+  <meta name="twitter:description" content="__DESCRIPTION__">
+  <meta name="twitter:image" content="__OG_IMAGE_URL__">
+  <meta name="twitter:image:alt" content="__COVER_ALT__">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script type="module" src="assets/app.js"></script>
+</head>
+<body>
+  <header class="site-head">
+    <a id="wordmark" class="wordmark" href="#top" aria-label="Home"></a>
+    <nav aria-label="Main navigation"><a href="#overview">Overview</a><a data-nav="destinations" href="#destinations">Destinations</a><a data-nav="days" href="#days">Days</a><a data-nav="stays" href="#stays">Stays</a><a data-nav="transports" href="#transports">Transport</a><a data-nav="map" href="#map-section">Map</a></nav>
+    <button id="personal-toggle" class="quiet-button" type="button" aria-pressed="false">Personal mode</button>
+  </header>
+  <main id="top">
+    <section id="overview" class="cover">
+      <img class="cover-image" src="assets/share-cover.jpg" alt="__COVER_ALT__">
+      <div class="cover-copy"><p id="date-range" class="date-range"></p><h1 id="trip-title"></h1><p id="trip-description" class="lead"></p></div>
+      <div id="route-sketch" class="route-sketch" aria-label="Route overview"></div>
+    </section>
+    <section id="destinations" class="section"><div class="section-head"><h2>Destinations</h2></div><div id="destination-list" class="destination-list"></div></section>
+    <section id="days" class="section"><div class="section-head"><h2>Day by day</h2></div><div id="day-list" class="day-list"></div></section>
+    <section id="transports" class="section" hidden><div class="section-head"><h2>Transport</h2></div><div id="transport-list" class="day-list"></div></section>
+    <section id="map-section" class="section" hidden><div class="section-head"><h2>Places and route</h2></div><div id="map-content" class="map-content"></div></section>
+    <section id="stays" class="section" hidden><div class="section-head"><h2>Stays</h2></div><div id="stay-list" class="stay-list"></div></section>
+    <section id="personal" class="section personal-panel" hidden>
+      <div class="section-head"><h2>Personal notes</h2><div class="actions"><button id="backup-export" type="button">Export backup</button><label class="file-button">Choose backup<input id="backup-file" type="file" accept="application/json,.json"></label><button id="backup-import" type="button" disabled>Preview restore</button></div></div>
+      <p id="restore-preview" class="restore-preview" aria-live="polite"></p>
+      <div id="personal-items" class="personal-items"></div>
+    </section>
+  </main>
+  <footer><span id="footer-title"></span></footer>
+</body>
+</html>
